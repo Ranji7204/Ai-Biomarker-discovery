@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Biomarker Discovery Assistant",
+  "description": "An advanced bioinformatics tool to analyze normalized gene expression data (TSV). Upload your data, define control/treatment groups, and perform DGE analysis. Visualize results with Volcano plots, MA plots, PCA plots, and a heatmap of significant genes. Leverage the Gemini API for AI-powered single-gene insights and functional enrichment analysis of biomarkers.",
+  "requestFramePermissions": []
+}
